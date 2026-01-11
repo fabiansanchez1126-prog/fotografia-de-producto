@@ -1,0 +1,7 @@
+{
+  "name": "Nikon D3200 Studio Controller",
+  "description": "Control de cámara Nikon D3200 vía USB/OTG para fotografía de producto con asistencia de IA para iluminación y composición.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
